@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+pymupdf
+numpy
+faiss-cpu
+sentence-transformers
+rank-bm25
+python-multipart
+streamlit
+requests
